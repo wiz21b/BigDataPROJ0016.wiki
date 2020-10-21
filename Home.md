@@ -31,3 +31,21 @@ Welcome to the BigDataPROJ0016 wiki!
 TBD
 
 
+# Notes friday
+
+Comment réduire notre paramétrisation de SIR à un problème d'optimisatio, ?
+
+- Linear optimisation (simplex) ?  no way, les éq. ne sont pas linéraire
+- https://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html#least-squares-minimization-least-squares
+
+
+# Some last tips
+
+Comment on en tient compte ?
+
+* The population of the city is 1000000. => INITIAL_POP=1000000
+* It is reported individuals may be infected and infectious without developing symptoms. => infectés = infectés * INFECTION_RATE
+* A good fraction of the individuals developing symptoms are being tested. => testés = TEST_COVERAGE * infectés
+* For now, tests are targeted at individuals with symptoms that are highly suspicious. => # testés == # infectés ?
+* The sensitivity of the test is estimated to be 70-90%. => P(infecté|sélectionné) = 80%
+* More information will unveil as we discover more about the disease or things get organized (e.g., better estimate of sensitivity, number of tests per day,incubation time, etc)
