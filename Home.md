@@ -1,3 +1,23 @@
+# Next mleeting
+
+Lundi 20h30.
+
+@sarah + @rob
+- déterminer R et E + finaliser modèle
+- documentation du modèle dans le code
+
+@stefan
+- choisir Euler ou ODE -> faire du code évolutif
+- revoir le code de Sarah.
+
+@Alex
+- évaluer la technique de calcul de l'erreur
+  - moindres carrés
+  - erreur max
+  - erreur standardisée (à la zscore)
+  - réaliser k-fold (on oublie celui-là car k-fold c’est du ML);
+
+
 # Project management notes
 
 Welcome to the BigDataPROJ0016 wiki!
@@ -63,3 +83,6 @@ Comment on en tient compte ?
 * More information will unveil as we discover more about the disease or things get organized (e.g., better estimate of sensitivity, number of tests per day,incubation time, etc)
 
 
+# TODO
+
+- évaluer l'erreur
