@@ -6,6 +6,9 @@ Lundi 20h30.
 - déterminer R et E + finaliser modèle
 - documentation du modèle dans le code
 
+Feedback:
+Que donnerait le code et SURTOUT le résultat si l'on utilisait la fonction Minimise de scipy au lieu de celle de lmfit? On a remarqué que les paramètres étaient très "incertains" (voir le résultat de la fonction report_fit()).
+
 @stefan
 - choisir Euler ou ODE -> faire du code évolutif
 - revoir le code de Sarah.
